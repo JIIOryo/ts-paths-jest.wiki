@@ -1,0 +1,1 @@
+<details> <summary>detail</summary><div> ******** </div></details>
